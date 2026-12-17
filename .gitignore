@@ -1,0 +1,19 @@
+# Maven / compilados
+target/
+bin/
+*.class
+*.jar
+*.log
+
+# IDEs
+.idea/
+.classpath
+.project
+.factorypath
+.settings/
+.vscode/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
